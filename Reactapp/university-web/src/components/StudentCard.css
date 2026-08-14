@@ -1,0 +1,100 @@
+/* ---------- Student Card ---------- */
+
+.student-card {
+    background: rgba(221, 14, 14, 0.863);
+    border: none !important;
+    border-radius: 18px;
+    padding: 24px !important;
+    margin: 20px !important;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+
+    transition: all 0.35s ease;
+
+    width: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.student-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgb(121, 242, 0);
+}
+
+/* ---------- Student Name ---------- */
+
+.student-card h3 {
+    margin: 0;
+    margin-bottom: 18px;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    color: #00ffff;
+
+    border-bottom: 2px solid #E2E8F0;
+    padding-bottom: 12px;
+}
+
+/* ---------- Details ---------- */
+
+.student-card {
+    width: 280px;      /* was 300px */
+    min-height: 260px;
+    padding: 20px;
+    margin: 0;         /* Remove margin */
+}
+
+.student-card p:first-of-type {
+    margin-top: 5px;
+}
+
+/* ---------- Button ---------- */
+
+.student-card button {
+
+    margin-top: 25px;
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg, #2563EB, #4F46E5);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: all .3s ease;
+}
+
+.student-card button:hover {
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 25px rgba(37, 99, 235, .35);
+
+    background: linear-gradient(135deg, #1D4ED8, #4338CA);
+}
+
+.student-card button:active {
+    transform: scale(.98);
+}
+.student-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+    margin:30px auto;
+    width:90%;
+}

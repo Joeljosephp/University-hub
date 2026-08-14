@@ -1,0 +1,88 @@
+/* ---------- Counter Card ---------- */
+
+.counter-container{
+    width: 420px;
+
+    margin: 60px auto;
+
+    padding: 35px;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.counter-container:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(37,99,235,.15);
+}
+
+/* ---------- Title ---------- */
+
+.counter-container h3{
+    margin: 0;
+
+    color: #334155;
+
+    font-size: 24px;
+
+    font-weight: 700;
+}
+
+/* ---------- Number ---------- */
+
+.counter-container h1{
+
+    margin: 25px 0;
+
+    font-size: 70px;
+
+    color: #2563EB;
+
+    font-weight: 800;
+}
+
+/* ---------- Buttons ---------- */
+
+.counter-container button{
+
+    width: 180px;
+
+    padding: 14px;
+
+    margin: 10px;
+
+    border: none;
+
+    border-radius: 12px;
+
+    background: linear-gradient(135deg,#2563EB,#4F46E5);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+.counter-container button:hover{
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 10px 20px rgba(37, 212, 235, 0.922);
+}
+
+.counter-container button:active{
+
+    transform: scale(.97);
+}

@@ -1,0 +1,105 @@
+/* ===========================
+   Search Bar Container
+=========================== */
+
+.search-container {
+    width: 90%;
+    max-width: 700px;
+
+    margin: 40px auto;
+
+    padding: 30px;
+
+    background: #624a4a;
+
+    border-radius: 18px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* ===========================
+   Title
+=========================== */
+
+.search-container h2,
+.search-container h3 {
+    margin: 0 0 10px;
+
+    color: #0ad36f;
+
+    font-size: 28px;
+
+    font-weight: 700;
+}
+
+/* ===========================
+   Label
+=========================== */
+
+.search-container label,
+.search-container p {
+    color: #d6a10f;
+
+    font-size: 16px;
+
+    margin-bottom: 10px;
+
+    display: block;
+}
+
+/* ===========================
+   Input Box
+=========================== */
+
+.search-container input {
+
+    width: 100%;
+
+    padding: 15px 18px;
+
+    border: 2px solid #086df1;
+
+    border-radius: 12px;
+
+    font-size: 16px;
+
+    color: #1E293B;
+
+    outline: none;
+
+    transition: all 0.3s ease;
+
+    box-sizing: border-box;
+}
+
+.search-container input::placeholder {
+    color: #94A3B8;
+}
+
+.search-container input:focus {
+
+    border-color: #2563EB;
+
+    box-shadow: 0 0 12px rgba(37, 99, 235, 0.2);
+}
+
+/* ===========================
+   Live Search Text
+=========================== */
+
+.search-result {
+
+    margin-top: 20px;
+
+    padding: 14px;
+
+    background: #F8FAFC;
+
+    border-left: 4px solid #2563EB;
+
+    border-radius: 10px;
+
+    color: #334155;
+
+    font-size: 15px;
+}

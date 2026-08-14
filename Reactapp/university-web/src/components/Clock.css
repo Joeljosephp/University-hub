@@ -1,0 +1,50 @@
+/* Center wrapper filling the entire viewport */
+
+.clock-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #fbfcff5b;
+    /* Sleek, professional dark background */
+    /* opacity: 30%; */
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    margin: 0;
+}
+/* Professional glassmorphism card structure */
+.clock-container {
+    background: rgba(7, 98, 225, 0.8);
+    border: 1px solid rgba(240, 246, 252, 0.1);
+    border-radius: 16px;
+    padding: 2rem 3.5rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s ease;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+/* Subtle glow effect when hovering over the card */
+.clock-container:hover {
+    transform: translateY(-2px);
+    border-color: rgba(88, 166, 255, 0.3);
+    
+}
+
+/* High-visibility, crisp typography */
+.clock-time {
+    font-size: 3.5rem;
+    font-weight: 600;
+    color: #f0f6fc;
+    /* Off-white for reduced eye strain */
+    letter-spacing: 2px;
+    margin: 0;
+    font-variant-numeric: tabular-nums;
+    /* Prevents text shifting as numbers change */
+}
+.al{
+  align-items: center;
+}

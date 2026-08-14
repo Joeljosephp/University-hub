@@ -1,0 +1,90 @@
+/* ===========================
+   Student List Section
+=========================== */
+
+.student-list-section{
+    width: 95%; /* Increased from 90% to give more breathing room */
+    max-width: 1200px; /* Increased from 1000px to fit 3 columns side-by-side */
+    margin: 60px auto;
+    text-align: center;
+}
+
+/* Heading */
+.student-list-section h2{
+    font-size: 36px;
+    color: #1E293B;
+    margin-bottom: 35px;
+    font-weight: 700;
+}
+
+/* Loading Text */
+.loading{
+    font-size: 18px;
+    color: #2563EB;
+    font-weight: 600;
+}
+
+/* Student Cards Container - FORCED SINGLE ROW */
+.student-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    /* Switched from Flex to Grid to guarantee structure */
+    display: grid;
+    /* Dynamically creates exactly 3 equal-width columns */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 25px;
+    width: 100%;
+}
+
+/* Individual Student Card */
+.student-box{
+    /* Removed fixed width (230px) so cards can expand or shrink fluidly within the grid */
+    width: 100%; 
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 25px;
+    box-sizing: border-box; /* Ensures padding doesn't break layout calculations */
+
+    border: 1px solid #E2E8F0;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+.student-box:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(37,99,235,0.15);
+}
+
+/* Student Name */
+.student-box h3{
+    margin: 0;
+    font-size: 22px;
+    color: #1E293B;
+}
+
+/* Major */
+.student-box p{
+    margin-top: 15px;
+    color: #64748B;
+    font-size: 16px;
+    font-weight: 500;
+
+    background: #EFF6FF;
+    color: #2563EB;
+
+    padding: 8px 12px;
+    border-radius: 20px;
+
+    display: inline-block;
+}
+
+/* RESPONSIVE HANDLING: 
+   If the screen gets too small (like mobile), they will stack cleanly 
+   so the layout doesn't break off the screen edge. */
+@media (max-width: 768px) {
+    .student-list {
+        grid-template-columns: 1fr;
+    }
+}
